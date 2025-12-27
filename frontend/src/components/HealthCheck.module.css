@@ -1,0 +1,39 @@
+.status {
+    padding: 1rem;
+    border-radius: 8px;
+    background-color: #f0f0f0;
+    color: #333;
+    margin-top: 1rem;
+}
+
+.error {
+    padding: 1rem;
+    border-radius: 8px;
+    background-color: #fee;
+    color: #c33;
+    margin-top: 1rem;
+}
+
+.success {
+    padding: 1rem;
+    border-radius: 8px;
+    background-color: #efe;
+    color: #363;
+    margin-top: 1rem;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background-color: #4caf50;
+    color: white;
+    border-radius: 16px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.success p {
+    margin: 0.5rem 0 0 0;
+    font-size: 0.95rem;
+}
